@@ -68,11 +68,11 @@ You can also use the services provided by Mirror Sites Matrix! See <https://m3u.
 | --- | --- | ---------- |
 | 112114.xyz | [112114_xyz.xml](/epg/112114_xyz.xml) | - |
 | fanmingming/live | [fmml.xml](/epg/fmml.xml) | update failed |
-| 51zmt.top | [51zmt.xml](/epg/51zmt.xml) | - |
+| 51zmt.top | [51zmt.xml](/epg/51zmt.xml) | ✅ |
 | 51zmt.top cc | [51zmt_cc.xml](/epg/51zmt_cc.xml) | update failed |
 | 51zmt.top difang | [51zmt_df.xml](/epg/51zmt_df.xml) | update failed |
 
-Updated at **Sat Dec 26 2026 23:23:37 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sun Dec 27 2026 04:12:16 GMT+0000 (Coordinated Universal Time)**
 
 See <https://m3u.vdu.us.kg> to get more.
 
