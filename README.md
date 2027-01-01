@@ -72,7 +72,7 @@ You can also use the services provided by Mirror Sites Matrix! See <https://m3u.
 | 51zmt.top cc | [51zmt_cc.xml](/epg/51zmt_cc.xml) | update failed |
 | 51zmt.top difang | [51zmt_df.xml](/epg/51zmt_df.xml) | update failed |
 
-Updated at **Thu Dec 31 2026 19:29:33 GMT+0000 (Coordinated Universal Time)**
+Updated at **Fri Jan 01 2027 01:11:48 GMT+0000 (Coordinated Universal Time)**
 
 See <https://m3u.vdu.us.kg> to get more.
 
